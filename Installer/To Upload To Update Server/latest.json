@@ -1,0 +1,6 @@
+{
+  "latest_version": "5.8.71",
+  "windows_installer_url": "https://lgreceiptupdate.gplans.ca/Logical_Group_Receipt_Processor_Setup.exe",
+  "mac_dmg_url": "https://lgreceiptupdate.gplans.ca/Logical_Group_Receipt_Processor_Mac_Installer.dmg",
+  "release_notes": "Detects combined BC GST/PST tax lines, improves tax parsing from OCR text, and keeps duplicate receipts unchecked and out of exports."
+}

@@ -1,0 +1,7 @@
+Amazon sample:
+Item(s) Subtotal: $88.99
+Shipping & Handling: $0.00
+Total before tax: $88.99
+Estimated GST/HST: $4.45
+Estimated PST/RST/QST: $6.23
+Grand Total: $99.67

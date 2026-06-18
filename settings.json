@@ -1,0 +1,20 @@
+{
+  "employee_name": "Geoff Strench",
+  "default_input_dir": "/Users/gstrench/Documents/Logical Group/Expenses/Origonal Recepts",
+  "default_output_dir": "/Users/gstrench/Documents/Logical Group/Expenses",
+  "skip_duplicates": true,
+  "duplicate_mode": "file_and_receipt",
+  "create_word_document": true,
+  "create_excel_workbook": true,
+  "create_renamed_cleaned_zip": true,
+  "default_codes": {
+    "Travel": "6480",
+    "Meals": "6485",
+    "Food": "6485",
+    "Office supplies": "6340",
+    "Gas": "6062",
+    "Internet security": "6405",
+    "Parking": "6480",
+    "Other": ""
+  }
+}

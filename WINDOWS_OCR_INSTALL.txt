@@ -1,0 +1,15 @@
+Windows OCR requirement
+
+For image/PDF receipts that do not contain embedded text, install Tesseract OCR:
+
+1. Install Tesseract OCR for Windows.
+   Common installer: UB Mannheim Tesseract OCR 64-bit build.
+
+2. Default install path should be:
+   C:\Program Files\Tesseract-OCR\tesseract.exe
+
+3. The app v5.8.16 automatically checks that path.
+   If you install somewhere else, set environment variable:
+   TESSERACT_CMD=C:\path\to\tesseract.exe
+
+4. Re-scan receipts after installing Tesseract.

@@ -1,0 +1,1 @@
+Logical Group Receipt Processor v5.8.71 - Combined Tax and Duplicate Export Fix

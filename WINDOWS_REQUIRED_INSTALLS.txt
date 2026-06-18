@@ -1,0 +1,34 @@
+Windows required installs for best results
+
+Install Python 3.11 or 3.12 first:
+
+winget install -e --id Python.Python.3.12
+
+On Windows ARM64, install the x64 Python build instead:
+
+winget install -e --id Python.Python.3.12 --architecture x64 --force
+
+If winget still leaves only Python ARM64 installed, manually install Python 3.12.10 x64:
+
+https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+
+If Windows opens the Microsoft Store when you type python, disable:
+Settings > Apps > Advanced app settings > App execution aliases
+Turn off python.exe and python3.exe.
+
+Run these in Command Prompt from the app folder:
+
+python -m pip install --upgrade pip
+python -m pip install pyinstaller pillow python-docx openpyxl pdfplumber pdf2image beautifulsoup4 lxml pytesseract
+python -m pip install --only-binary=:all: pymupdf==1.26.1
+python -c "import zipfile; from PIL import Image; import bs4, openpyxl, fitz, pdfplumber, pytesseract, docx, lxml; print('Engine package check OK')"
+
+To create the Windows installer EXE, install Inno Setup 6:
+
+winget install -e --id JRSoftware.InnoSetup
+
+For OCR of image-only receipts, install Tesseract OCR:
+C:\Program Files\Tesseract-OCR\tesseract.exe
+
+If you want pdf2image as a fallback, install Poppler for Windows and add its bin folder to PATH.
+However, PyMuPDF is preferred and usually enough for rendering PDFs.
